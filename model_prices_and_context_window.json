@@ -1894,6 +1894,7 @@
     "supports_audio_input": false,
     "supports_function_calling": false,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_web_search": false
   },
   "gemini-2.5-pro": {
@@ -1993,6 +1994,7 @@
     "supports_parallel_function_calling": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true,
+    "supports_speech_metadata": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true,
