@@ -1807,7 +1807,7 @@
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 2e-06,
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supported_endpoints": [
       "/v1/realtime"
     ],
@@ -2542,7 +2542,7 @@
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supported_endpoints": [
       "/v1/realtime"
     ],
@@ -2986,6 +2986,25 @@
     "output_cost_per_token_flex": 1.875e-06,
     "output_cost_per_token_priority": 6.75e-06,
     "prompt_cache_min_tokens": 4096,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5e-07,
+        "cache_read_input_token_cost_batches": 7.5e-08,
+        "cache_read_input_token_cost_flex": 7.5e-08,
+        "cache_read_input_token_cost_priority": 2.7e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -3055,6 +3074,25 @@
     "output_cost_per_token_flex": 1.875e-06,
     "output_cost_per_token_priority": 6.75e-06,
     "prompt_cache_min_tokens": 4096,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5e-07,
+        "cache_read_input_token_cost_batches": 7.5e-08,
+        "cache_read_input_token_cost_flex": 7.5e-08,
+        "cache_read_input_token_cost_priority": 2.7e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -3122,6 +3160,25 @@
     "output_cost_per_token_flex": 1.875e-06,
     "output_cost_per_token_priority": 6.75e-06,
     "prompt_cache_min_tokens": 4096.0,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5e-07,
+        "cache_read_input_token_cost_batches": 7.5e-08,
+        "cache_read_input_token_cost_flex": 7.5e-08,
+        "cache_read_input_token_cost_priority": 2.7e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -3242,7 +3299,7 @@
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supported_endpoints": [
       "/v1/realtime"
     ],
@@ -3276,7 +3333,7 @@
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supported_endpoints": [
       "/v1/realtime"
     ],
@@ -3871,6 +3928,17 @@
     "mode": "chat",
     "output_cost_per_reasoning_token": 5e-06,
     "output_cost_per_token": 5e-06,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 2e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_audio_token": 2e-06,
+        "input_cost_per_token": 2e-06,
+        "output_cost_per_reasoning_token": 1e-05,
+        "output_cost_per_token": 1e-05,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -8310,6 +8378,22 @@
     ],
     "regional_processing_uplift_multiplier_eu": 1.1,
     "regional_processing_uplift_multiplier_us": 1.1,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost_above_12hr_above_272k_tokens_ultrafast": 0.00024,
+        "cache_creation_input_token_cost_above_12hr_ultrafast": 0.00012,
+        "cache_creation_input_token_cost_above_272k_tokens_ultrafast": 0.00012,
+        "cache_creation_input_token_cost_ultrafast": 6e-05,
+        "cache_read_input_token_cost_above_272k_tokens_ultrafast": 4.8e-06,
+        "cache_read_input_token_cost_ultrafast": 2.4e-06,
+        "effective_at": "2027-03-01T08:00:00Z",
+        "input_cost_per_token_above_272k_tokens_ultrafast": 9.6e-05,
+        "input_cost_per_token_ultrafast": 4.8e-05,
+        "output_cost_per_token_above_272k_tokens_ultrafast": 0.00036,
+        "output_cost_per_token_ultrafast": 0.00024,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.01,
       "search_context_size_low": 0.01,
@@ -8532,6 +8616,22 @@
     ],
     "regional_processing_uplift_multiplier_eu": 1.1,
     "regional_processing_uplift_multiplier_us": 1.1,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost_above_12hr_above_272k_tokens_ultrafast": 6e-05,
+        "cache_creation_input_token_cost_above_12hr_ultrafast": 3e-05,
+        "cache_creation_input_token_cost_above_272k_tokens_ultrafast": 3e-05,
+        "cache_creation_input_token_cost_ultrafast": 1.5e-05,
+        "cache_read_input_token_cost_above_272k_tokens_ultrafast": 1.2e-06,
+        "cache_read_input_token_cost_ultrafast": 6e-07,
+        "effective_at": "2027-03-01T08:00:00Z",
+        "input_cost_per_token_above_272k_tokens_ultrafast": 2.4e-05,
+        "input_cost_per_token_ultrafast": 1.2e-05,
+        "output_cost_per_token_above_272k_tokens_ultrafast": 9e-05,
+        "output_cost_per_token_ultrafast": 6e-05,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.01,
       "search_context_size_low": 0.01,
