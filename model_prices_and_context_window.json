@@ -9091,7 +9091,6 @@
     },
     "supported_endpoints": [
       "/v1/chat/completions",
-      "/v1/batch",
       "/v1/responses"
     ],
     "supported_modalities": [
@@ -11689,8 +11688,7 @@
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses",
-      "/v1/realtime",
-      "/v1/batch"
+      "/v1/realtime"
     ],
     "supported_modalities": [
       "text",
@@ -11769,8 +11767,7 @@
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses",
-      "/v1/realtime",
-      "/v1/batch"
+      "/v1/realtime"
     ],
     "supported_modalities": [
       "text",
@@ -11812,8 +11809,7 @@
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses",
-      "/v1/realtime",
-      "/v1/batch"
+      "/v1/realtime"
     ],
     "supported_modalities": [
       "text",
@@ -11898,8 +11894,7 @@
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses",
-      "/v1/realtime",
-      "/v1/batch"
+      "/v1/realtime"
     ],
     "supported_modalities": [
       "text",
